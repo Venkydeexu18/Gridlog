@@ -1,0 +1,1 @@
+import{t as e}from"./data-service-C74O7zl_.js";var t=`force-dynamic`;async function n(t){return e(t)}async function r(t){return e(t)}export{n as GET,r as POST,t as dynamic};

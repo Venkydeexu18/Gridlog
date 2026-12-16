@@ -1,0 +1,31 @@
+{
+  "name": "gridlog-local",
+  "main": "worker/index.js",
+  "no_bundle": true,
+  "find_additional_modules": true,
+  "rules": [
+    {
+      "type": "ESModule",
+      "globs": [
+        "**/*.js"
+      ]
+    }
+  ],
+  "compatibility_date": "2026-05-15",
+  "compatibility_flags": [
+    "nodejs_compat"
+  ],
+  "assets": {
+    "directory": "public"
+  },
+  "vars": {
+    "GRIDLOG_PERSONAL_DB": "enabled"
+  },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_id": "00000000-0000-0000-0000-000000000000",
+      "database_name": "gridlog-local"
+    }
+  ]
+}

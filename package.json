@@ -1,0 +1,15 @@
+{
+  "name": "gridlog-local",
+  "private": true,
+  "scripts": {
+    "build": "esbuild page.jsx --jsx-factory=u.createElement --outfile=public/_next/static/chunks/page-BW4vX_vS.js",
+    "setup": "wrangler d1 execute DB --local --file demo.sql",
+    "start": "npm run build && npm run setup && wrangler dev --local --ip localhost --port 8794",
+    "test": "node test.cjs"
+  },
+  "devDependencies": {
+    "wrangler": "4.173.1",
+    "esbuild": "0.28.2",
+    "playwright": "1.66.0"
+  }
+}
